@@ -1,0 +1,2572 @@
+[
+  {
+    "id": "1d00ec8e20cd5f39be16ab16d9a8cf4e",
+    "nome": "Administração - Bacharelado",
+    "area": "Gestão",
+    "modalidade": "Bacharelado • EAD / Semipresencial / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=1d00ec8e20cd5f39be16ab16d9a8cf4e",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=1d00ec8e20cd5f39be16ab16d9a8cf4e&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=1d00ec8e20cd5f39be16ab16d9a8cf4e&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=1d00ec8e20cd5f39be16ab16d9a8cf4e&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "f198b1200eaa3a23b67002f0ae8f35a3",
+    "nome": "Administração Pública - Bacharelado",
+    "area": "Gestão",
+    "modalidade": "Bacharelado • EAD",
+    "duracao": "8 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=f198b1200eaa3a23b67002f0ae8f35a3",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=f198b1200eaa3a23b67002f0ae8f35a3&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "f9b09b278afcf5179bc8200e9cfa6b6b",
+    "nome": "Agrocomputação - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 199,00",
+    "url": "https://www.unic.com.br/inscricao?id=f9b09b278afcf5179bc8200e9cfa6b6b",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=f9b09b278afcf5179bc8200e9cfa6b6b&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=f9b09b278afcf5179bc8200e9cfa6b6b&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "c8fe3994ba0e19e0e69541833e63cf57",
+    "nome": "Agronegócios - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=c8fe3994ba0e19e0e69541833e63cf57",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=c8fe3994ba0e19e0e69541833e63cf57&modality=semipresencial",
+      "EAD": "https://www.unic.com.br/inscricao?id=c8fe3994ba0e19e0e69541833e63cf57&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "24aa569d3d43ed366854730d6793ac75",
+    "nome": "Agronomia - Bacharelado",
+    "area": "Engenharias e Arquitetura",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 218,99",
+    "url": "https://www.unic.com.br/inscricao?id=24aa569d3d43ed366854730d6793ac75",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=24aa569d3d43ed366854730d6793ac75&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=24aa569d3d43ed366854730d6793ac75&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "e00edaf95dd4365262712e4f4716cd72",
+    "nome": "Análise e Desenvolvimento de Sistemas - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD / Semipresencial / Presencial",
+    "duracao": "5 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=e00edaf95dd4365262712e4f4716cd72",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=e00edaf95dd4365262712e4f4716cd72&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=e00edaf95dd4365262712e4f4716cd72&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=e00edaf95dd4365262712e4f4716cd72&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "0669c10b6cf5c877b854c52847af5092",
+    "nome": "Arquitetura de Dados - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "5 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=0669c10b6cf5c877b854c52847af5092",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=0669c10b6cf5c877b854c52847af5092&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "461cfb0e2e13f035ab2a6b74aba37478",
+    "nome": "Arquitetura e Urbanismo - Bacharelado",
+    "area": "Engenharias e Arquitetura",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 218,99",
+    "url": "https://www.unic.com.br/inscricao?id=461cfb0e2e13f035ab2a6b74aba37478",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=461cfb0e2e13f035ab2a6b74aba37478&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=461cfb0e2e13f035ab2a6b74aba37478&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "1ef1c356fc47da4478e809c7d9834dae",
+    "nome": "Artes Visuais - Bacharelado",
+    "area": "Artes e Design",
+    "modalidade": "Bacharelado • EAD",
+    "duracao": "6 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=1ef1c356fc47da4478e809c7d9834dae",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=1ef1c356fc47da4478e809c7d9834dae&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "6ee2da82ccb3d4c92a8d3013306c7fe8",
+    "nome": "Artes Visuais - Licenciatura",
+    "area": "Educação",
+    "modalidade": "Licenciatura • Semipresencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 189,01",
+    "url": "https://www.unic.com.br/inscricao?id=6ee2da82ccb3d4c92a8d3013306c7fe8",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=6ee2da82ccb3d4c92a8d3013306c7fe8&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "a977ef9604d026c9da9a8953c31a222c",
+    "nome": "Automação Industrial - Tecnólogo",
+    "area": "Engenharias e Arquitetura",
+    "modalidade": "Tecnólogo • Presencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 479,00",
+    "url": "https://www.unic.com.br/inscricao?id=a977ef9604d026c9da9a8953c31a222c",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=a977ef9604d026c9da9a8953c31a222c&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "fb254b6632b7377c9726454ae61f9e3f",
+    "nome": "Banco de Dados - Tecnólogo",
+    "area": "Ciências exatas e da terra",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "5 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=fb254b6632b7377c9726454ae61f9e3f",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=fb254b6632b7377c9726454ae61f9e3f&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "72a6dda876632cd78ab52eb380fabb95",
+    "nome": "Biomedicina - Bacharelado",
+    "area": "Saúde",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 278,98",
+    "url": "https://www.unic.com.br/inscricao?id=72a6dda876632cd78ab52eb380fabb95",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=72a6dda876632cd78ab52eb380fabb95&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=72a6dda876632cd78ab52eb380fabb95&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "dfebce70a71dfd45ba1d8874b3e1f50b",
+    "nome": "Blockchain, Criptomoedas e Finanças na Era Digital - Tecnólogo",
+    "area": "Finanças",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=dfebce70a71dfd45ba1d8874b3e1f50b",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=dfebce70a71dfd45ba1d8874b3e1f50b&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "a2107244ed63e7d7edd8d096f4363e35",
+    "nome": "Cibersegurança -tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "5 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=a2107244ed63e7d7edd8d096f4363e35",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=a2107244ed63e7d7edd8d096f4363e35&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "7b2fbf404938a3d6a47456d4ff674c5f",
+    "nome": "Ciência da Computação - Bacharelado",
+    "area": "Tecnologia",
+    "modalidade": "Bacharelado • EAD / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=7b2fbf404938a3d6a47456d4ff674c5f",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=7b2fbf404938a3d6a47456d4ff674c5f&modality=ead",
+      "Presencial": "https://www.unic.com.br/inscricao?id=7b2fbf404938a3d6a47456d4ff674c5f&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "a70cfb9d7b11c95388b67a83ecd89ca9",
+    "nome": "Ciência de Dados - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "5 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=a70cfb9d7b11c95388b67a83ecd89ca9",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=a70cfb9d7b11c95388b67a83ecd89ca9&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "26b3a7bfc21038a55e456358521b1a60",
+    "nome": "Ciência Política - Bacharelado",
+    "area": "Setor Público",
+    "modalidade": "Bacharelado • EAD",
+    "duracao": "7 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=26b3a7bfc21038a55e456358521b1a60",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=26b3a7bfc21038a55e456358521b1a60&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "4019511d54c9dc79039690064a7fb57d",
+    "nome": "Ciências Aeronáuticas - Bacharelado",
+    "area": "Engenharias e Arquitetura",
+    "modalidade": "Bacharelado • Presencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 599,00",
+    "url": "https://www.unic.com.br/inscricao?id=4019511d54c9dc79039690064a7fb57d",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=4019511d54c9dc79039690064a7fb57d&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "33e25478c39e270fdc88117fd4ed716a",
+    "nome": "Ciências Biológicas - Licenciatura",
+    "area": "Educação",
+    "modalidade": "Licenciatura • Semipresencial / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 199,02",
+    "url": "https://www.unic.com.br/inscricao?id=33e25478c39e270fdc88117fd4ed716a",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=33e25478c39e270fdc88117fd4ed716a&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=33e25478c39e270fdc88117fd4ed716a&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "7097575f5c6ed0709a313ac587e485f9",
+    "nome": "Ciências Contábeis - Bacharelado",
+    "area": "Finanças",
+    "modalidade": "Bacharelado • EAD / Semipresencial / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=7097575f5c6ed0709a313ac587e485f9",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=7097575f5c6ed0709a313ac587e485f9&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=7097575f5c6ed0709a313ac587e485f9&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=7097575f5c6ed0709a313ac587e485f9&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "3e65a0abd3e75621e4be864709f918ea",
+    "nome": "Ciências Econômicas - Bacharelado",
+    "area": "Finanças",
+    "modalidade": "Bacharelado • EAD / Semipresencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=3e65a0abd3e75621e4be864709f918ea",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=3e65a0abd3e75621e4be864709f918ea&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=3e65a0abd3e75621e4be864709f918ea&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "73d8f964415a9c3205d0cea86bf8c21c",
+    "nome": "Coaching e Desenvolvimento Humano - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 99,00",
+    "url": "https://www.unic.com.br/inscricao?id=73d8f964415a9c3205d0cea86bf8c21c",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=73d8f964415a9c3205d0cea86bf8c21c&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "db6c3ab20b33e753222ff65f8a4e5df4",
+    "nome": "Comércio Exterior - Tecnólogo",
+    "area": "Inovação e Negócios",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=db6c3ab20b33e753222ff65f8a4e5df4",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=db6c3ab20b33e753222ff65f8a4e5df4&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "6a6299ba364503756849bd1485d75132",
+    "nome": "Computação em Nuvem - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "5 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=6a6299ba364503756849bd1485d75132",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=6a6299ba364503756849bd1485d75132&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "b1ef7dcd107d95b6bd12b00370e25d19",
+    "nome": "Criminologia - Bacharelado",
+    "area": "Direito",
+    "modalidade": "Bacharelado • EAD",
+    "duracao": "6 semestres",
+    "preco": "R$ 148,99",
+    "url": "https://www.unic.com.br/inscricao?id=b1ef7dcd107d95b6bd12b00370e25d19",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=b1ef7dcd107d95b6bd12b00370e25d19&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "8a8116330a3ab9c8543bf5f9ea654bc9",
+    "nome": "Cst em Automação Industrial",
+    "area": "Geral",
+    "modalidade": "Presencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 399,00",
+    "url": "https://www.unic.com.br/inscricao?id=8a8116330a3ab9c8543bf5f9ea654bc9",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=8a8116330a3ab9c8543bf5f9ea654bc9&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "2290501a366072af990d370726f9fe39",
+    "nome": "Cst em Automação Industrial",
+    "area": "Geral",
+    "modalidade": "Presencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 399,00",
+    "url": "https://www.unic.com.br/inscricao?id=2290501a366072af990d370726f9fe39",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=2290501a366072af990d370726f9fe39&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "0688f68bf1268cab2217bd041de392b3",
+    "nome": "Cst em Mecatrônica Industrial",
+    "area": "Geral",
+    "modalidade": "Presencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 339,00",
+    "url": "https://www.unic.com.br/inscricao?id=0688f68bf1268cab2217bd041de392b3",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=0688f68bf1268cab2217bd041de392b3&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "b32ee7cf3f8cdddcde93814ec897af28",
+    "nome": "Cst em Segurança no Trabalho",
+    "area": "Geral",
+    "modalidade": "Presencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 649,00",
+    "url": "https://www.unic.com.br/inscricao?id=b32ee7cf3f8cdddcde93814ec897af28",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=b32ee7cf3f8cdddcde93814ec897af28&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "bdaa3585318760406d3dbe3259de06fd",
+    "nome": "Desenvolvimento Mobile - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 148,99",
+    "url": "https://www.unic.com.br/inscricao?id=bdaa3585318760406d3dbe3259de06fd",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=bdaa3585318760406d3dbe3259de06fd&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "a75c8bed262cb2e393b14bf556b28058",
+    "nome": "Desenvolvimento Web - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=a75c8bed262cb2e393b14bf556b28058",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=a75c8bed262cb2e393b14bf556b28058&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "1c98ae9ee17a6545aa43468a37e5d9ea",
+    "nome": "Design - Bacharelado",
+    "area": "Artes e Design",
+    "modalidade": "Bacharelado • Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 359,00",
+    "url": "https://www.unic.com.br/inscricao?id=1c98ae9ee17a6545aa43468a37e5d9ea",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=1c98ae9ee17a6545aa43468a37e5d9ea&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "0fc6f47869e8df896e2047f8351afa38",
+    "nome": "Design de Interiores - Tecnólogo",
+    "area": "Artes e Design",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 148,99",
+    "url": "https://www.unic.com.br/inscricao?id=0fc6f47869e8df896e2047f8351afa38",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=0fc6f47869e8df896e2047f8351afa38&modality=semipresencial",
+      "EAD": "https://www.unic.com.br/inscricao?id=0fc6f47869e8df896e2047f8351afa38&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "f9fbb320ee16265f5fd292a7c15ae66b",
+    "nome": "Design de Moda - Tecnólogo",
+    "area": "Artes e Design",
+    "modalidade": "Tecnólogo • EAD / Semipresencial / Presencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=f9fbb320ee16265f5fd292a7c15ae66b",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=f9fbb320ee16265f5fd292a7c15ae66b&modality=semipresencial",
+      "EAD": "https://www.unic.com.br/inscricao?id=f9fbb320ee16265f5fd292a7c15ae66b&modality=ead",
+      "Presencial": "https://www.unic.com.br/inscricao?id=f9fbb320ee16265f5fd292a7c15ae66b&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "26eae5dbf13d24956a122160093c7dae",
+    "nome": "Design Gráfico - Tecnólogo",
+    "area": "Artes e Design",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=26eae5dbf13d24956a122160093c7dae",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=26eae5dbf13d24956a122160093c7dae&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=26eae5dbf13d24956a122160093c7dae&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "6a81d2aea0e56beb7819e4b28636bbd8",
+    "nome": "Devops - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=6a81d2aea0e56beb7819e4b28636bbd8",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=6a81d2aea0e56beb7819e4b28636bbd8&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "e084f3647e312d58c44972484ffcc083",
+    "nome": "Direito - Bacharelado",
+    "area": "Direito",
+    "modalidade": "Bacharelado • Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 459,00",
+    "url": "https://www.unic.com.br/inscricao?id=e084f3647e312d58c44972484ffcc083",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=e084f3647e312d58c44972484ffcc083&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "aaa516a6cca59bb6ef39b0903dc106bf",
+    "nome": "Educação Especial - Licenciatura",
+    "area": "Educação",
+    "modalidade": "Licenciatura • Semipresencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 218,99",
+    "url": "https://www.unic.com.br/inscricao?id=aaa516a6cca59bb6ef39b0903dc106bf",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=aaa516a6cca59bb6ef39b0903dc106bf&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "5664cf9d12bad0fda3dbb28afcee8eb2",
+    "nome": "Educação Física - Bacharelado",
+    "area": "Saúde",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 238,99",
+    "url": "https://www.unic.com.br/inscricao?id=5664cf9d12bad0fda3dbb28afcee8eb2",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=5664cf9d12bad0fda3dbb28afcee8eb2&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=5664cf9d12bad0fda3dbb28afcee8eb2&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "2be54679c64d574eb141640866ea86a7",
+    "nome": "Educação Física - Licenciatura",
+    "area": "Educação",
+    "modalidade": "Licenciatura • Semipresencial / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 199,02",
+    "url": "https://www.unic.com.br/inscricao?id=2be54679c64d574eb141640866ea86a7",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=2be54679c64d574eb141640866ea86a7&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=2be54679c64d574eb141640866ea86a7&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "534b97d0f0197c3bd176da89c6c31b13",
+    "nome": "Empreendedorismo - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=534b97d0f0197c3bd176da89c6c31b13",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=534b97d0f0197c3bd176da89c6c31b13&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "a7465fc7ec7235c069a5808ec0a11e3a",
+    "nome": "Empreendedorismo e Novos Negócios - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=a7465fc7ec7235c069a5808ec0a11e3a",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=a7465fc7ec7235c069a5808ec0a11e3a&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "44ce4c455a63dd5f9c028ed2a94fbc82",
+    "nome": "Enfermagem - Bacharelado",
+    "area": "Saúde",
+    "modalidade": "Bacharelado • Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 428,00",
+    "url": "https://www.unic.com.br/inscricao?id=44ce4c455a63dd5f9c028ed2a94fbc82",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=44ce4c455a63dd5f9c028ed2a94fbc82&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "9364b1e76a3bf098e04002b7ab7a6569",
+    "nome": "Engenharia Ambiental - Bacharelado",
+    "area": "Engenharias e Arquitetura",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 299,01",
+    "url": "https://www.unic.com.br/inscricao?id=9364b1e76a3bf098e04002b7ab7a6569",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=9364b1e76a3bf098e04002b7ab7a6569&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=9364b1e76a3bf098e04002b7ab7a6569&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "159ef840f4d1928c0d786ec55b34661a",
+    "nome": "Engenharia Ambiental e Sanitária - Bacharelado",
+    "area": "Engenharias",
+    "modalidade": "Bacharelado • Semipresencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 349,01",
+    "url": "https://www.unic.com.br/inscricao?id=159ef840f4d1928c0d786ec55b34661a",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=159ef840f4d1928c0d786ec55b34661a&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "2a6c9298612f81dd466e79e30faafcf6",
+    "nome": "Engenharia Civil - Bacharelado",
+    "area": "Engenharias e Arquitetura",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 278,98",
+    "url": "https://www.unic.com.br/inscricao?id=2a6c9298612f81dd466e79e30faafcf6",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=2a6c9298612f81dd466e79e30faafcf6&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=2a6c9298612f81dd466e79e30faafcf6&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "5b2e8732bc5a49bf4103dd46e2eea1fd",
+    "nome": "Engenharia da Computação - Bacharelado",
+    "area": "Engenharias e Arquitetura",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 299,01",
+    "url": "https://www.unic.com.br/inscricao?id=5b2e8732bc5a49bf4103dd46e2eea1fd",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=5b2e8732bc5a49bf4103dd46e2eea1fd&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=5b2e8732bc5a49bf4103dd46e2eea1fd&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "8d9226317345ae6437c7773c58e52678",
+    "nome": "Engenharia de Controle e Automação - Bacharelado",
+    "area": "Engenharias e Arquitetura",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 299,01",
+    "url": "https://www.unic.com.br/inscricao?id=8d9226317345ae6437c7773c58e52678",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=8d9226317345ae6437c7773c58e52678&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=8d9226317345ae6437c7773c58e52678&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "22e790f14bb739154e74ddb86870744c",
+    "nome": "Engenharia de Produção - Bacharelado",
+    "area": "Engenharias e Arquitetura",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 278,98",
+    "url": "https://www.unic.com.br/inscricao?id=22e790f14bb739154e74ddb86870744c",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=22e790f14bb739154e74ddb86870744c&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=22e790f14bb739154e74ddb86870744c&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "182efd137875049f6e8921ea39fd4447",
+    "nome": "Engenharia de Software - Bacharelado",
+    "area": "Engenharias e Arquitetura",
+    "modalidade": "Bacharelado • EAD",
+    "duracao": "8 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=182efd137875049f6e8921ea39fd4447",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=182efd137875049f6e8921ea39fd4447&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "db19adff79358c15f7773e36aecaaee4",
+    "nome": "Engenharia Elétrica - Bacharelado",
+    "area": "Engenharias e Arquitetura",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 278,98",
+    "url": "https://www.unic.com.br/inscricao?id=db19adff79358c15f7773e36aecaaee4",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=db19adff79358c15f7773e36aecaaee4&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=db19adff79358c15f7773e36aecaaee4&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "369589d1c0ad49d52a765f59c48c78cf",
+    "nome": "Engenharia Mecânica - Bacharelado",
+    "area": "Engenharias e Arquitetura",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 278,98",
+    "url": "https://www.unic.com.br/inscricao?id=369589d1c0ad49d52a765f59c48c78cf",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=369589d1c0ad49d52a765f59c48c78cf&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=369589d1c0ad49d52a765f59c48c78cf&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "eab4f8182858c5916ec938269b4b5854",
+    "nome": "Engenharia Química - Bacharelado",
+    "area": "Engenharias e Arquitetura",
+    "modalidade": "Bacharelado • Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 599,00",
+    "url": "https://www.unic.com.br/inscricao?id=eab4f8182858c5916ec938269b4b5854",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=eab4f8182858c5916ec938269b4b5854&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "b65ac770e2056b2629b83913a22afd69",
+    "nome": "Estética e Cosmética - Tecnólogo",
+    "area": "Saúde",
+    "modalidade": "Tecnólogo • Semipresencial / Presencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 218,99",
+    "url": "https://www.unic.com.br/inscricao?id=b65ac770e2056b2629b83913a22afd69",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=b65ac770e2056b2629b83913a22afd69&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=b65ac770e2056b2629b83913a22afd69&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "834532c19fde8d37de383cbf7870789a",
+    "nome": "Eventos - Tecnólogo",
+    "area": "Marketing e Comunicação",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=834532c19fde8d37de383cbf7870789a",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=834532c19fde8d37de383cbf7870789a&modality=semipresencial",
+      "EAD": "https://www.unic.com.br/inscricao?id=834532c19fde8d37de383cbf7870789a&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "b05de30dd01c0081d9d0088274d6e7d3",
+    "nome": "Farmácia - Bacharelado",
+    "area": "Saúde",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 278,98",
+    "url": "https://www.unic.com.br/inscricao?id=b05de30dd01c0081d9d0088274d6e7d3",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=b05de30dd01c0081d9d0088274d6e7d3&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=b05de30dd01c0081d9d0088274d6e7d3&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "bafab564fc4bf8d0da9e0ebc493116a2",
+    "nome": "Filosofia - Licenciatura",
+    "area": "Educação",
+    "modalidade": "Licenciatura • Semipresencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 218,99",
+    "url": "https://www.unic.com.br/inscricao?id=bafab564fc4bf8d0da9e0ebc493116a2",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=bafab564fc4bf8d0da9e0ebc493116a2&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "bd4ffcb6f93496b906af33b6875c2a7f",
+    "nome": "Fisioterapia - Bacharelado",
+    "area": "Saúde",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 278,98",
+    "url": "https://www.unic.com.br/inscricao?id=bd4ffcb6f93496b906af33b6875c2a7f",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=bd4ffcb6f93496b906af33b6875c2a7f&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=bd4ffcb6f93496b906af33b6875c2a7f&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "316410cd4537f4a93911f8481f000232",
+    "nome": "Fonoaudiologia - Bacharealado - Bacharelado",
+    "area": "Geral",
+    "modalidade": "Bacharelado • Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 599,00",
+    "url": "https://www.unic.com.br/inscricao?id=316410cd4537f4a93911f8481f000232",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=316410cd4537f4a93911f8481f000232&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "32ec4dfffc59eef618c91e7bcec80ff8",
+    "nome": "Fonoaudiologia - Bacharelado",
+    "area": "Ciências biológicas e da saúde",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 278,98",
+    "url": "https://www.unic.com.br/inscricao?id=32ec4dfffc59eef618c91e7bcec80ff8",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=32ec4dfffc59eef618c91e7bcec80ff8&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=32ec4dfffc59eef618c91e7bcec80ff8&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "e525c15d44bdb2587c0884ff25a2f78e",
+    "nome": "Fotografia - Tecnólogo",
+    "area": "Artes e Design",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=e525c15d44bdb2587c0884ff25a2f78e",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=e525c15d44bdb2587c0884ff25a2f78e&modality=semipresencial",
+      "EAD": "https://www.unic.com.br/inscricao?id=e525c15d44bdb2587c0884ff25a2f78e&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "df7187c60011821d6191ffcce89416b4",
+    "nome": "Gastronomia - Tecnólogo",
+    "area": "Alimentos e Bebidas",
+    "modalidade": "Tecnólogo • EAD / Semipresencial / Presencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=df7187c60011821d6191ffcce89416b4",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=df7187c60011821d6191ffcce89416b4&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=df7187c60011821d6191ffcce89416b4&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=df7187c60011821d6191ffcce89416b4&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "be4b06bdeacb1c34c334b663fd6e944f",
+    "nome": "Geografia - Licenciatura",
+    "area": "Educação",
+    "modalidade": "Licenciatura • Semipresencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 179,01",
+    "url": "https://www.unic.com.br/inscricao?id=be4b06bdeacb1c34c334b663fd6e944f",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=be4b06bdeacb1c34c334b663fd6e944f&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "2a74ac24568596f47e9418440ccc03f7",
+    "nome": "Gerontologia - Tecnólogo",
+    "area": "Saúde",
+    "modalidade": "Tecnólogo • Semipresencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 218,99",
+    "url": "https://www.unic.com.br/inscricao?id=2a74ac24568596f47e9418440ccc03f7",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=2a74ac24568596f47e9418440ccc03f7&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "28de94e64948ff15671afabcef726039",
+    "nome": "Gestão Ambiental - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • Semipresencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 179,01",
+    "url": "https://www.unic.com.br/inscricao?id=28de94e64948ff15671afabcef726039",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=28de94e64948ff15671afabcef726039&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "2c95b09d57ea3d59aa2d19b14a0fc6d9",
+    "nome": "Gestão Comercial - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD / Semipresencial / Presencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=2c95b09d57ea3d59aa2d19b14a0fc6d9",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=2c95b09d57ea3d59aa2d19b14a0fc6d9&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=2c95b09d57ea3d59aa2d19b14a0fc6d9&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=2c95b09d57ea3d59aa2d19b14a0fc6d9&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "ced354d3220aa2018bcb09f4caab2d94",
+    "nome": "Gestão da Inovação - Tecnólogo",
+    "area": "Inovação e Negócios",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=ced354d3220aa2018bcb09f4caab2d94",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=ced354d3220aa2018bcb09f4caab2d94&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "1c996aec25446f0baa167def7c9253d3",
+    "nome": "Gestão da Produção Industrial - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=1c996aec25446f0baa167def7c9253d3",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=1c996aec25446f0baa167def7c9253d3&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=1c996aec25446f0baa167def7c9253d3&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "77c6bb37577a4a98f7b95904ae8aac3a",
+    "nome": "Gestão da Qualidade - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD / Semipresencial / Presencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=77c6bb37577a4a98f7b95904ae8aac3a",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=77c6bb37577a4a98f7b95904ae8aac3a&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=77c6bb37577a4a98f7b95904ae8aac3a&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=77c6bb37577a4a98f7b95904ae8aac3a&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "d73bf5669474b0c5b844f188378a2064",
+    "nome": "Gestão da Tecnologia da Informação - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD / Presencial",
+    "duracao": "5 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=d73bf5669474b0c5b844f188378a2064",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=d73bf5669474b0c5b844f188378a2064&modality=ead",
+      "Presencial": "https://www.unic.com.br/inscricao?id=d73bf5669474b0c5b844f188378a2064&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "b820d3fcbcd883573c3c7c641d610281",
+    "nome": "Gestão de Cooperativas - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 148,99",
+    "url": "https://www.unic.com.br/inscricao?id=b820d3fcbcd883573c3c7c641d610281",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=b820d3fcbcd883573c3c7c641d610281&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "f76452d63a44f87903edeced8986ae0f",
+    "nome": "Gestão de Produto - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=f76452d63a44f87903edeced8986ae0f",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=f76452d63a44f87903edeced8986ae0f&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "7201a6da2e2cb0915f957b2c785ad2e5",
+    "nome": "Gestão de Recursos Humanos - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD / Semipresencial / Presencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=7201a6da2e2cb0915f957b2c785ad2e5",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=7201a6da2e2cb0915f957b2c785ad2e5&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=7201a6da2e2cb0915f957b2c785ad2e5&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=7201a6da2e2cb0915f957b2c785ad2e5&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "e2fdffe691de472e249e72216c5d72d3",
+    "nome": "Gestão de Segurança Privada - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD / Presencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=e2fdffe691de472e249e72216c5d72d3",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=e2fdffe691de472e249e72216c5d72d3&modality=ead",
+      "Presencial": "https://www.unic.com.br/inscricao?id=e2fdffe691de472e249e72216c5d72d3&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "4a491f426d30eda723bd99d37e39e571",
+    "nome": "Gestão de Turismo - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 99,00",
+    "url": "https://www.unic.com.br/inscricao?id=4a491f426d30eda723bd99d37e39e571",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=4a491f426d30eda723bd99d37e39e571&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "87c63cad040fcff85bd6c019a0d32f28",
+    "nome": "Gestão do Agronegócio",
+    "area": "Geral",
+    "modalidade": "Presencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 479,00",
+    "url": "https://www.unic.com.br/inscricao?id=87c63cad040fcff85bd6c019a0d32f28",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=87c63cad040fcff85bd6c019a0d32f28&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "36ca1133b27dcea8933c69f2647a9ee7",
+    "nome": "Gestão Financeira - Tecnólogo",
+    "area": "Finanças",
+    "modalidade": "Tecnólogo • EAD / Semipresencial / Presencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=36ca1133b27dcea8933c69f2647a9ee7",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=36ca1133b27dcea8933c69f2647a9ee7&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=36ca1133b27dcea8933c69f2647a9ee7&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=36ca1133b27dcea8933c69f2647a9ee7&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "7f51e90c12c9fdc22335ffb040cc9e27",
+    "nome": "Gestão Hospitalar - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • Semipresencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 199,02",
+    "url": "https://www.unic.com.br/inscricao?id=7f51e90c12c9fdc22335ffb040cc9e27",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=7f51e90c12c9fdc22335ffb040cc9e27&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "256d6813968534937594ffb6b8a4cbc5",
+    "nome": "Gestão Portuária - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "6 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=256d6813968534937594ffb6b8a4cbc5",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=256d6813968534937594ffb6b8a4cbc5&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "39be409b876c1701422746cfecdbe17c",
+    "nome": "Gestão Pública - Tecnólogo",
+    "area": "Setor Público",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=39be409b876c1701422746cfecdbe17c",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=39be409b876c1701422746cfecdbe17c&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=39be409b876c1701422746cfecdbe17c&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "86531f51646b93547d07f96e5222fde8",
+    "nome": "História - Licenciatura",
+    "area": "Educação",
+    "modalidade": "Licenciatura • Semipresencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 189,01",
+    "url": "https://www.unic.com.br/inscricao?id=86531f51646b93547d07f96e5222fde8",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=86531f51646b93547d07f96e5222fde8&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "fe0e84b2026ea7a9b043a6409ee55b78",
+    "nome": "Inteligência Artificial e Ciência de Dados - Bacharelado",
+    "area": "Tecnologia",
+    "modalidade": "Bacharelado • EAD",
+    "duracao": "8 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=fe0e84b2026ea7a9b043a6409ee55b78",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=fe0e84b2026ea7a9b043a6409ee55b78&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "b17db1d90a99da9940796d0bcd23cc83",
+    "nome": "Inteligência de Mercado e Análise de Dados - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "5 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=b17db1d90a99da9940796d0bcd23cc83",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=b17db1d90a99da9940796d0bcd23cc83&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "fd72a46564dda83c532ec289e7fd3c21",
+    "nome": "Investigação e Perícia Criminal - Tecnólogo",
+    "area": "Direito",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=fd72a46564dda83c532ec289e7fd3c21",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=fd72a46564dda83c532ec289e7fd3c21&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "71b6e847abd115ffe0a50ffaa33fd02d",
+    "nome": "Investigação e Perícia Judicial - Tecnólogo",
+    "area": "Ciências exatas e da terra",
+    "modalidade": "Tecnólogo • Semipresencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 199,00",
+    "url": "https://www.unic.com.br/inscricao?id=71b6e847abd115ffe0a50ffaa33fd02d",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=71b6e847abd115ffe0a50ffaa33fd02d&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "2d67659ba1abc024a06daf85416ec67f",
+    "nome": "Jogos Digitais - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "5 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=2d67659ba1abc024a06daf85416ec67f",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=2d67659ba1abc024a06daf85416ec67f&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "954ba2168c8c593be4f6b44de865cd4e",
+    "nome": "Jornalismo - Bacharelado",
+    "area": "Marketing e Comunicação",
+    "modalidade": "Bacharelado • EAD / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=954ba2168c8c593be4f6b44de865cd4e",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=954ba2168c8c593be4f6b44de865cd4e&modality=ead",
+      "Presencial": "https://www.unic.com.br/inscricao?id=954ba2168c8c593be4f6b44de865cd4e&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "82c3f4618bdf73325276bb7a4d5081f9",
+    "nome": "Letras - Português - Licenciatura",
+    "area": "Educação",
+    "modalidade": "Licenciatura • Semipresencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 189,01",
+    "url": "https://www.unic.com.br/inscricao?id=82c3f4618bdf73325276bb7a4d5081f9",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=82c3f4618bdf73325276bb7a4d5081f9&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "b99b4742d07d262d2d04f11975a2fcf8",
+    "nome": "Letras - Português e Espanhol - Licenciatura",
+    "area": "Educação",
+    "modalidade": "Licenciatura • Semipresencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 199,02",
+    "url": "https://www.unic.com.br/inscricao?id=b99b4742d07d262d2d04f11975a2fcf8",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=b99b4742d07d262d2d04f11975a2fcf8&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "f564d3694655209135f9788e55054527",
+    "nome": "Letras - Português e Inglês - Bacharelado",
+    "area": "Educação",
+    "modalidade": "Bacharelado • Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 659,00",
+    "url": "https://www.unic.com.br/inscricao?id=f564d3694655209135f9788e55054527",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=f564d3694655209135f9788e55054527&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "c2552f22cd1169f7993a28ec927d7485",
+    "nome": "Letras - Português e Inglês - Licenciatura",
+    "area": "Educação",
+    "modalidade": "Licenciatura • Semipresencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 189,01",
+    "url": "https://www.unic.com.br/inscricao?id=c2552f22cd1169f7993a28ec927d7485",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=c2552f22cd1169f7993a28ec927d7485&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "f9f280dd5b5bf40ba9f1362c48909991",
+    "nome": "Logística - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD / Semipresencial / Presencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=f9f280dd5b5bf40ba9f1362c48909991",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=f9f280dd5b5bf40ba9f1362c48909991&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=f9f280dd5b5bf40ba9f1362c48909991&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=f9f280dd5b5bf40ba9f1362c48909991&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "a6032c1fbc863563d9b16cbe7de1eafd",
+    "nome": "Marketing - Tecnólogo",
+    "area": "Marketing e Comunicação",
+    "modalidade": "Tecnólogo • EAD / Semipresencial / Presencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=a6032c1fbc863563d9b16cbe7de1eafd",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=a6032c1fbc863563d9b16cbe7de1eafd&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=a6032c1fbc863563d9b16cbe7de1eafd&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=a6032c1fbc863563d9b16cbe7de1eafd&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "6c95c454700a8d1e16e000a5726d6511",
+    "nome": "Marketing Digital - Tecnólogo",
+    "area": "Marketing e Comunicação",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=6c95c454700a8d1e16e000a5726d6511",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=6c95c454700a8d1e16e000a5726d6511&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=6c95c454700a8d1e16e000a5726d6511&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "73b8c67774b7b77544ae43dc340aceae",
+    "nome": "Matemática - Licenciatura",
+    "area": "Educação",
+    "modalidade": "Licenciatura • Semipresencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 189,01",
+    "url": "https://www.unic.com.br/inscricao?id=73b8c67774b7b77544ae43dc340aceae",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=73b8c67774b7b77544ae43dc340aceae&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "7ef850c5b016b55b196e95aa4f21c53a",
+    "nome": "Mediação - Tecnólogo",
+    "area": "Direito",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=7ef850c5b016b55b196e95aa4f21c53a",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=7ef850c5b016b55b196e95aa4f21c53a&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "lbUU3eZ7Eoilczp94mvHF4YMZ706ZAXd",
+    "nome": "Medicina - Bacharelado",
+    "area": "Saúde",
+    "modalidade": "Bacharelado • Presencial",
+    "duracao": "12 semestres",
+    "preco": "R$ 12999,00",
+    "url": "https://www.unic.com.br/inscricao?id=lbUU3eZ7Eoilczp94mvHF4YMZ706ZAXd",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=lbUU3eZ7Eoilczp94mvHF4YMZ706ZAXd&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "5d10bfa5fa4ec2b50ec7eb792300ee45",
+    "nome": "Medicina Veterinária - Bacharelado",
+    "area": "Saúde",
+    "modalidade": "Bacharelado • Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 663,00",
+    "url": "https://www.unic.com.br/inscricao?id=5d10bfa5fa4ec2b50ec7eb792300ee45",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=5d10bfa5fa4ec2b50ec7eb792300ee45&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "5daeffa75dc557c542e11985c900e21b",
+    "nome": "Negócios Imobiliários - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=5daeffa75dc557c542e11985c900e21b",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=5daeffa75dc557c542e11985c900e21b&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "2780e98ca342b1432b4fbebe206605e6",
+    "nome": "Nutrição - Bacharelado",
+    "area": "Saúde",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 278,98",
+    "url": "https://www.unic.com.br/inscricao?id=2780e98ca342b1432b4fbebe206605e6",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=2780e98ca342b1432b4fbebe206605e6&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=2780e98ca342b1432b4fbebe206605e6&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "5079b85c97ea0cda8f6b19484cd7e25b",
+    "nome": "Odontologia - Bacharelado",
+    "area": "Saúde",
+    "modalidade": "Bacharelado • Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 989,00",
+    "url": "https://www.unic.com.br/inscricao?id=5079b85c97ea0cda8f6b19484cd7e25b",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=5079b85c97ea0cda8f6b19484cd7e25b&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "451ac02e673aa6ab3762cfada1984ed8",
+    "nome": "Pedagogia - Licenciatura",
+    "area": "Educação",
+    "modalidade": "Licenciatura • Semipresencial / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 218,99",
+    "url": "https://www.unic.com.br/inscricao?id=451ac02e673aa6ab3762cfada1984ed8",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=451ac02e673aa6ab3762cfada1984ed8&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=451ac02e673aa6ab3762cfada1984ed8&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "33da38c13499d0c3715ed7fb56b5e82c",
+    "nome": "Podologia - Tecnólogo",
+    "area": "Saúde",
+    "modalidade": "Tecnólogo • Semipresencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 218,99",
+    "url": "https://www.unic.com.br/inscricao?id=33da38c13499d0c3715ed7fb56b5e82c",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=33da38c13499d0c3715ed7fb56b5e82c&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "d5fc86f6df70b79192566c03543162c9",
+    "nome": "Processos Gerenciais - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=d5fc86f6df70b79192566c03543162c9",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=d5fc86f6df70b79192566c03543162c9&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=d5fc86f6df70b79192566c03543162c9&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "d5f9f40816dab7a3db51fee456972548",
+    "nome": "Produção Audiovisual - Tecnólogo",
+    "area": "Artes e Design",
+    "modalidade": "Tecnólogo • EAD / Semipresencial / Presencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=d5f9f40816dab7a3db51fee456972548",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=d5f9f40816dab7a3db51fee456972548&modality=semipresencial",
+      "EAD": "https://www.unic.com.br/inscricao?id=d5f9f40816dab7a3db51fee456972548&modality=ead",
+      "Presencial": "https://www.unic.com.br/inscricao?id=d5f9f40816dab7a3db51fee456972548&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "6e5f1a89e2e2213f60f19b7870e11986",
+    "nome": "Psicologia - Bacharelado",
+    "area": "Saúde",
+    "modalidade": "Bacharelado • Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 449,00",
+    "url": "https://www.unic.com.br/inscricao?id=6e5f1a89e2e2213f60f19b7870e11986",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=6e5f1a89e2e2213f60f19b7870e11986&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "2a9a546b382b4aa1a57ea1ac1dc8dabe",
+    "nome": "Psicologia -bacharelado",
+    "area": "Geral",
+    "modalidade": "Bacharelado • Presencial",
+    "duracao": "10 semestres",
+    "preco": "R$ 599,00",
+    "url": "https://www.unic.com.br/inscricao?id=2a9a546b382b4aa1a57ea1ac1dc8dabe",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Presencial": "https://www.unic.com.br/inscricao?id=2a9a546b382b4aa1a57ea1ac1dc8dabe&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "aa3b72266a6f38fcd62f7a577c4997be",
+    "nome": "Psicopedagogia - Bacharelado",
+    "area": "Educação",
+    "modalidade": "Bacharelado • Semipresencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 179,01",
+    "url": "https://www.unic.com.br/inscricao?id=aa3b72266a6f38fcd62f7a577c4997be",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=aa3b72266a6f38fcd62f7a577c4997be&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "6485d2a78257f843328736e7fb33aab3",
+    "nome": "Publicidade e Propaganda - Bacharelado",
+    "area": "Marketing e Comunicação",
+    "modalidade": "Bacharelado • EAD / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 169,00",
+    "url": "https://www.unic.com.br/inscricao?id=6485d2a78257f843328736e7fb33aab3",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=6485d2a78257f843328736e7fb33aab3&modality=ead",
+      "Presencial": "https://www.unic.com.br/inscricao?id=6485d2a78257f843328736e7fb33aab3&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "5f0a39c061b6127af110644aeea08a92",
+    "nome": "Publicidade e Propaganda - Marketing - Bacharelado",
+    "area": "Marketing e Comunicação",
+    "modalidade": "Bacharelado • EAD",
+    "duracao": "8 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=5f0a39c061b6127af110644aeea08a92",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=5f0a39c061b6127af110644aeea08a92&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "aaad09efd699c4798aed653151f126f9",
+    "nome": "Química - Bacharelado",
+    "area": "Ciências, Exatas e Tecnologia",
+    "modalidade": "Bacharelado • Semipresencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 218,99",
+    "url": "https://www.unic.com.br/inscricao?id=aaad09efd699c4798aed653151f126f9",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=aaad09efd699c4798aed653151f126f9&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "2070d7f0f9958cb371b93b4aa73510ef",
+    "nome": "Radiologia - Tecnólogo",
+    "area": "Saúde",
+    "modalidade": "Tecnólogo • Semipresencial / Presencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 199,02",
+    "url": "https://www.unic.com.br/inscricao?id=2070d7f0f9958cb371b93b4aa73510ef",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=2070d7f0f9958cb371b93b4aa73510ef&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=2070d7f0f9958cb371b93b4aa73510ef&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "d918d7e7a9738440b9c62e5e4dd20bbe",
+    "nome": "Redes de Computadores - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD / Semipresencial / Presencial",
+    "duracao": "5 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=d918d7e7a9738440b9c62e5e4dd20bbe",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=d918d7e7a9738440b9c62e5e4dd20bbe&modality=semipresencial",
+      "EAD": "https://www.unic.com.br/inscricao?id=d918d7e7a9738440b9c62e5e4dd20bbe&modality=ead",
+      "Presencial": "https://www.unic.com.br/inscricao?id=d918d7e7a9738440b9c62e5e4dd20bbe&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "9cc08e9d85232f386cbcdcac8bbedced",
+    "nome": "Relações Internacionais - Bacharelado",
+    "area": "Ciências Sociais, Serviços e Outros",
+    "modalidade": "Bacharelado • EAD",
+    "duracao": "8 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=9cc08e9d85232f386cbcdcac8bbedced",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=9cc08e9d85232f386cbcdcac8bbedced&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "6520832e61473e14bd3f7812f07b9be3",
+    "nome": "Secretariado - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=6520832e61473e14bd3f7812f07b9be3",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=6520832e61473e14bd3f7812f07b9be3&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "a3cdb8da386b0afbb4789a8220f86382",
+    "nome": "Segurança Cibernética - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • Semipresencial",
+    "duracao": "5 semestres",
+    "preco": "R$ 199,00",
+    "url": "https://www.unic.com.br/inscricao?id=a3cdb8da386b0afbb4789a8220f86382",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=a3cdb8da386b0afbb4789a8220f86382&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "6f852e4b89462095e8b4080c0edfdc28",
+    "nome": "Segurança da Informação - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "5 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=6f852e4b89462095e8b4080c0edfdc28",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=6f852e4b89462095e8b4080c0edfdc28&modality=semipresencial",
+      "EAD": "https://www.unic.com.br/inscricao?id=6f852e4b89462095e8b4080c0edfdc28&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "d6148639d9b2ab849d5233c62eca5c03",
+    "nome": "Segurança no Trabalho - Tecnólogo",
+    "area": "Gestão",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "6 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=d6148639d9b2ab849d5233c62eca5c03",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=d6148639d9b2ab849d5233c62eca5c03&modality=semipresencial",
+      "EAD": "https://www.unic.com.br/inscricao?id=d6148639d9b2ab849d5233c62eca5c03&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "53b64b89455ec804a9a4773ecb93ed1b",
+    "nome": "Segurança Pública - Tecnólogo",
+    "area": "Setor Público",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=53b64b89455ec804a9a4773ecb93ed1b",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=53b64b89455ec804a9a4773ecb93ed1b&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=53b64b89455ec804a9a4773ecb93ed1b&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "13e7c1c61ae79feabeebff252bcfd704",
+    "nome": "Serviço Social - Bacharelado",
+    "area": "Setor Público",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 179,01",
+    "url": "https://www.unic.com.br/inscricao?id=13e7c1c61ae79feabeebff252bcfd704",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=13e7c1c61ae79feabeebff252bcfd704&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=13e7c1c61ae79feabeebff252bcfd704&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "8c08bf5642e62e95bd59c6b77933d2f7",
+    "nome": "Serviços Jurídicos Cartorários e Notariais - Tecnólogo",
+    "area": "Direito",
+    "modalidade": "Tecnólogo • EAD / Semipresencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=8c08bf5642e62e95bd59c6b77933d2f7",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=8c08bf5642e62e95bd59c6b77933d2f7&modality=ead",
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=8c08bf5642e62e95bd59c6b77933d2f7&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "60b668bbfd3bca22600f75203c6d4681",
+    "nome": "Sistemas de Informação - Bacharelado",
+    "area": "Tecnologia",
+    "modalidade": "Bacharelado • EAD / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=60b668bbfd3bca22600f75203c6d4681",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=60b668bbfd3bca22600f75203c6d4681&modality=ead",
+      "Presencial": "https://www.unic.com.br/inscricao?id=60b668bbfd3bca22600f75203c6d4681&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "03493e07778f996b4cf7d40f9d9df91e",
+    "nome": "Sistemas para Internet - Tecnólogo",
+    "area": "Tecnologia",
+    "modalidade": "Tecnólogo • EAD",
+    "duracao": "5 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=03493e07778f996b4cf7d40f9d9df91e",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=03493e07778f996b4cf7d40f9d9df91e&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "4e08585393f8ba473ab7b6c4e0aa1fb6",
+    "nome": "Sociologia - Licenciatura",
+    "area": "Educação",
+    "modalidade": "Licenciatura • Semipresencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 218,99",
+    "url": "https://www.unic.com.br/inscricao?id=4e08585393f8ba473ab7b6c4e0aa1fb6",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=4e08585393f8ba473ab7b6c4e0aa1fb6&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "29563e7dcfe6fe9f5aab7cccabeec1ec",
+    "nome": "Teologia - Bacharelado",
+    "area": "Educação",
+    "modalidade": "Bacharelado • EAD",
+    "duracao": "8 semestres",
+    "preco": "R$ 138,99",
+    "url": "https://www.unic.com.br/inscricao?id=29563e7dcfe6fe9f5aab7cccabeec1ec",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "EAD"
+    ],
+    "linksPorModalidade": {
+      "EAD": "https://www.unic.com.br/inscricao?id=29563e7dcfe6fe9f5aab7cccabeec1ec&modality=ead"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "a319b5c1f800e3b1cba0af4e4913c030",
+    "nome": "Terapia Ocupacional - Bacharelado",
+    "area": "Ciências biológicas e da saúde",
+    "modalidade": "Bacharelado • Semipresencial / Presencial",
+    "duracao": "8 semestres",
+    "preco": "R$ 249,01",
+    "url": "https://www.unic.com.br/inscricao?id=a319b5c1f800e3b1cba0af4e4913c030",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial",
+      "Presencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=a319b5c1f800e3b1cba0af4e4913c030&modality=semipresencial",
+      "Presencial": "https://www.unic.com.br/inscricao?id=a319b5c1f800e3b1cba0af4e4913c030&modality=presencial"
+    },
+    "origemDados": "parametrizador"
+  },
+  {
+    "id": "f9d6c714ebe5c49492499e8318c9f664",
+    "nome": "Terapias Integrativas e Complementares - Tecnólogo",
+    "area": "Saúde",
+    "modalidade": "Tecnólogo • Semipresencial",
+    "duracao": "4 semestres",
+    "preco": "R$ 218,99",
+    "url": "https://www.unic.com.br/inscricao?id=f9d6c714ebe5c49492499e8318c9f664",
+    "marca": "unic",
+    "nivel": "graduacao",
+    "duracoesDisponiveis": [],
+    "modalidadesDisponiveis": [
+      "Semipresencial"
+    ],
+    "linksPorModalidade": {
+      "Semipresencial": "https://www.unic.com.br/inscricao?id=f9d6c714ebe5c49492499e8318c9f664&modality=semipresencial"
+    },
+    "origemDados": "parametrizador"
+  }
+]

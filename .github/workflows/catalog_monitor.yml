@@ -1,0 +1,46 @@
+name: Catalog Monitor and Alert
+
+on:
+  schedule:
+    # Roda a cada 15 minutos para alertas em tempo real
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+jobs:
+  check-catalogs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run Catalog Check and Send Alerts
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          ALERT_FROM: ${{ secrets.ALERT_FROM }}
+          ALERT_RECIPIENTS: ${{ secrets.ALERT_RECIPIENTS }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          node -e '
+          (async () => {
+            try {
+              const { runScheduledCatalogCheckAndNotify } = await import("./server/backgroundMailer.ts");
+              console.log("Executando verificação de catálogos via GitHub Actions...");
+              const result = await runScheduledCatalogCheckAndNotify({ forceSendIfUnchanged: false });
+              console.log("Resultado da verificação:", JSON.stringify(result, null, 2));
+            } catch (err) {
+              console.error("Erro na execução do workflow:", err);
+              process.exit(1);
+            }
+          })();
+          '

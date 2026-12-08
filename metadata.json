@@ -1,0 +1,8 @@
+{
+  "name": "Base de Conhecimento - Catálogo Cogna",
+  "description": "Base de Conhecimento do Catálogo Cogna: Anhanguera, Unopar e demais marcas. Ferramenta para processamento de planilhas e captura automática de cursos de Graduação e Pós-Graduação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
